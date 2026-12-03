@@ -1,10 +1,13 @@
 {
     "name": "opencontent/trentinofamiglia",
-    "description": "Trentino Famiglia design",
-    "type": "ezpublish-legacy-extension",
+    "description": "Trentino Famiglia design Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "license": "GPL-2.0",    
     "minimum-stability": "dev",
     "require": {
         "ezsystems/ezpublish-legacy-installer": "*"
+    },
+    "extra": {
+        "exponential": { "status": "community" }
     }
 }
